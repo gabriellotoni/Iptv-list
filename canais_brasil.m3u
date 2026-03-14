@@ -1,0 +1,74 @@
+#EXTM3U x-tvg-url="" refresh="3600"
+
+########################################
+## TV ABERTA - CANAIS PÚBLICOS BRASIL ##
+## Gerado em: Março 2026              ##
+## Uso: Pessoal / TV aberta e pública ##
+########################################
+
+# ============================
+# GRUPO: Emissoras Públicas (EBC)
+# ============================
+
+#EXTINF:-1 tvg-id="tvbrasil.br" tvg-name="TV Brasil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/TV_Brasil_logo.svg/200px-TV_Brasil_logo.svg.png" group-title="Públicas | EBC" tvg-country="BR" tvg-language="Portuguese",TV Brasil
+https://svs.itv.org.br/tvbrasil/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="canaleducacao.br" tvg-name="Canal Educação" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Canal_Educa%C3%A7%C3%A3o.png/200px-Canal_Educa%C3%A7%C3%A3o.png" group-title="Públicas | EBC" tvg-country="BR" tvg-language="Portuguese",Canal Educação (TV Escola)
+https://svs.itv.org.br/tvescola/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="canalsaude.br" tvg-name="Canal Saúde" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Canal_Sa%C3%BAde_logo.png/200px-Canal_Sa%C3%BAde_logo.png" group-title="Públicas | EBC" tvg-country="BR" tvg-language="Portuguese",Canal Saúde
+https://svs.itv.org.br/canalsaude/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="canalgov.br" tvg-name="Canal Gov" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Canal_Gov_logo.png/200px-Canal_Gov_logo.png" group-title="Públicas | EBC" tvg-country="BR" tvg-language="Portuguese",Canal Gov
+https://svs.itv.org.br/canalgov/live/playlist.m3u8
+
+# ============================
+# GRUPO: Legislativo / Judiciário
+# ============================
+
+#EXTINF:-1 tvg-id="tvcamara.br" tvg-name="TV Câmara" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Logo_TV_C%C3%A2mara.png/200px-Logo_TV_C%C3%A2mara.png" group-title="Legislativo | Judiciário" tvg-country="BR" tvg-language="Portuguese",TV Câmara
+https://streams.camara.leg.br/camara/livestream.m3u8
+
+#EXTINF:-1 tvg-id="tvsenado.br" tvg-name="TV Senado" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/TV_Senado_logo.svg/200px-TV_Senado_logo.svg.png" group-title="Legislativo | Judiciário" tvg-country="BR" tvg-language="Portuguese",TV Senado
+https://senado.map.fastly.net/senado/livestream.m3u8
+
+#EXTINF:-1 tvg-id="tvjustica.br" tvg-name="TV Justiça" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/TV_Justi%C3%A7a_logo.svg/200px-TV_Justi%C3%A7a_logo.svg.png" group-title="Legislativo | Judiciário" tvg-country="BR" tvg-language="Portuguese",TV Justiça
+https://stf.map.fastly.net/tvjustica/livestream.m3u8
+
+# ============================
+# GRUPO: TV Cultura
+# ============================
+
+#EXTINF:-1 tvg-id="tvcultura.br" tvg-name="TV Cultura" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/TV_Cultura_logo_2014.svg/200px-TV_Cultura_logo_2014.svg.png" group-title="TV Cultura" tvg-country="BR" tvg-language="Portuguese",TV Cultura
+https://streaming.tvcultura.com.br/hls/tvcultura/index.m3u8
+
+#EXTINF:-1 tvg-id="tvcultura2.br" tvg-name="TV Cultura (alt.)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/TV_Cultura_logo_2014.svg/200px-TV_Cultura_logo_2014.svg.png" group-title="TV Cultura" tvg-country="BR" tvg-language="Portuguese",TV Cultura (espelho)
+https://d1f4t1r7cz08o0.cloudfront.net/tvcultura/index.m3u8
+
+# ============================
+# GRUPO: TV Aberta Comercial
+# ============================
+
+#EXTINF:-1 tvg-id="band.br" tvg-name="Band" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Band_logo_2011.svg/200px-Band_logo_2011.svg.png" group-title="TV Aberta" tvg-country="BR" tvg-language="Portuguese",Band
+https://mlivetv-i.akamaihd.net/hls/live/265023/band/master.m3u8
+
+#EXTINF:-1 tvg-id="redetv.br" tvg-name="RedeTV!" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/RedeTV%21_logo.svg/200px-RedeTV%21_logo.svg.png" group-title="TV Aberta" tvg-country="BR" tvg-language="Portuguese",RedeTV!
+https://d1f4t1r7cz08o0.cloudfront.net/redetv/live/playlist.m3u8
+
+# ============================
+# GRUPO: Regionais e Universitárias
+# ============================
+
+#EXTINF:-1 tvg-id="tvufsc.br" tvg-name="TV UFSC" tvg-logo="" group-title="Educação | Universitárias" tvg-country="BR" tvg-language="Portuguese",TV UFSC
+https://ufsc.map.fastly.net/tvufsc/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="tvminas.br" tvg-name="TV Minas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV_Minas_2018.png/200px-TV_Minas_2018.png" group-title="Educação | Universitárias" tvg-country="BR" tvg-language="Portuguese",TV Minas
+https://tvminas.live.edge.mediaservices.windows.net/tvminas/master.m3u8
+
+#EXTINF:-1 tvg-id="tvcidadevertical.br" tvg-name="TV Cidade" tvg-logo="" group-title="Educação | Universitárias" tvg-country="BR" tvg-language="Portuguese",TV Cidade (Fortaleza)
+https://d1f4t1r7cz08o0.cloudfront.net/tvcidade/live/playlist.m3u8
+
+########################################
+## FIM DA LISTA                       ##
+## Dúvidas? Use o VLC ou IPTV Smarters##
+########################################
